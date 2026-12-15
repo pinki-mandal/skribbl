@@ -1,0 +1,31 @@
+{
+  "name": "skribbl-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time multiplayer backend for Skribbl.io clone",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/phase2.integration.ts tests/phase3.integration.ts tests/phase4.integration.ts tests/phase5.integration.ts tests/phase6.integration.ts tests/phase7.integration.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
